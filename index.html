@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Торговля в Иркутске в XVII веке</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            background-color: #e5e7eb;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            font-family: 'Arimo', sans-serif;
+            color: #3e2723;
+        }
+
+        .slide {
+            width: 1000px;
+            height: 600px;
+            background-color: #fcf5e5;
+            background-image: url('https://www.transparenttextures.com/patterns/old-paper.png');
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            padding: 50px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        h1, h2 {
+            font-family: 'Playfair+Display', serif;
+            color: #263238;
+            margin: 0 0 20px 0;
+        }
+
+        .title-slide {
+            text-align: center;
+            justify-content: center;
+            border: 10px double #d7ccc8;
+        }
+
+        .title-slide h1 { font-size: 60px; }
+        .title-slide p { font-size: 24px; color: #5d4037; }
+
+        .slide-header {
+            font-size: 36px;
+            border-bottom: 2px solid #bcaaa4;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+
+        p, li { font-size: 20px; line-height: 1.5; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .box {
+            background: rgba(255, 255, 255, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #d7ccc8;
+        }
+
+        .icon-row {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 40px;
+        }
+
+        .icon-item {
+            text-align: center;
+            width: 30%;
+        }
+
+        .icon-item i {
+            font-size: 40px;
+            color: #795548;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            margin-top: 20px;
+        }
+
+        th { background: #795548; color: white; padding: 12px; }
+        td { padding: 12px; border: 1px solid #d7ccc8; }
+
+        .timeline {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 100px;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 15px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: #a1887f;
+        }
+
+        .time-point {
+            position: relative;
+            text-align: center;
+            width: 20%;
+        }
+
+        .dot {
+            width: 30px;
+            height: 30px;
+            background: #5d4037;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            z-index: 2;
+            position: relative;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+    </style>
+</head>
+<body>
+
+<!-- Слайд 1: Титульный -->
+<div class="slide title-slide">
+    <h1>Торговля в Иркутске</h1>
+    <p>Краткий обзор XVII века</p>
+    <p style="margin-top: 40px; font-style: italic;">История Сибири • 7 класс</p>
+</div>
+
+<!-- Слайд 2: Местоположение -->
+<div class="slide">
+    <div class="slide-header">Почему именно Иркутск?</div>
+    <div class="grid">
+        <div class="box">
+            <h3>Местоположение</h3>
+            <p>Город построили там, где река Иркут впадает в Ангару. Это был идеальная среда для торговли.</p>
+        </div>
+        <div class="box">
+            <h3>Торговый путь</h3>
+            <p>Через Иркутск шли все дороги на Байкал, в Китай и за океан.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Слайд 3: Пушнина -->
+<div class="slide">
+    <div class="slide-header">Главный товар — мех</div>
+    <div class="grid">
+        <div>
+            <p>В XVII веке мех (особенно соболь) ценился как золото. Его называли <strong>«мягкая рухлядь»</strong>.</p>
+            <p>Иркутск стал центром сбора <strong>ясака</strong> — налога, который местные жители платили государству пушниной.</p>
+        </div>
+        <div>
+            <img src="https://avatars.mds.yandex.net/i?id=358d4c3de88141a70b7f48da4bf40168_l-5343286-images-thumbs&n=13" alt="Пушнина">
+        </div>
+    </div>
+</div>
+
+<!-- Слайд 4: Кто торговал -->
+<div class="slide">
+    <div class="slide-header">Участники торговли</div>
+    <div class="icon-row">
+        <div class="icon-item">
+            <i class="fa-solid fa-person-rifle"></i>
+            <h3>Казаки</h3>
+            <p>Меняли ножи и топоры на шкурки зверей.</p>
+        </div>
+        <div class="icon-item">
+            <i class="fa-solid fa-coins"></i>
+            <h3>Купцы</h3>
+            <p>Привозили товары из Москвы и городов Европы.</p>
+        </div>
+        <div class="icon-item">
+            <i class="fa-solid fa-horse"></i>
+            <h3>Кочевники</h3>
+            <p>Продавали скот, коней и мясо.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Слайд 5: Товары -->
+<div class="slide">
+    <div class="slide-header">Что покупали и продавали</div>
+    <table>
+        <thead>
+            <tr>
+                <th>Импорт в Иркутск</th>
+                <th>Экспорт из Иркутска</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Хлеб, соль, мука</td>
+                <td>Дорогой мех (соболь, белка)</td>
+            </tr>
+            <tr>
+                <td>Ткани и одежда</td>
+                <td>Рыба и мясо</td>
+            </tr>
+            <tr>
+                <td>Инструменты из железа</td>
+                <td>Моржовая кость</td>
+            </tr>
+            <tr>
+                <td>Порох и свинец</td>
+                <td>Китайский чай и шелк</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- Слайд 6: Дороги -->
+<div class="slide">
+    <div class="slide-header">Трудности пути</div>
+    <div class="grid">
+        <div class="box">
+            <h3>Речной путь</h3>
+            <p>Летом плавали на больших лодках - <strong>дощаниках</strong>. Это было долго и опасно из-за порогов.</p>
+        </div>
+        <div class="box">
+            <h3>Зимний путь</h3>
+            <p>Зимой ехали на санях прямо по льду замерзших рек. Это было быстрее, чем по суше.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Слайд 7: Важные даты -->
+<div class="slide">
+    <div class="slide-header">Как рос город</div>
+    <div class="timeline">
+        <div class="time-point">
+            <div class="dot"></div>
+            <strong>1661</strong>
+            <p>Основан Иркутский острог</p>
+        </div>
+        <div class="time-point">
+            <div class="dot"></div>
+            <strong>1686</strong>
+            <p>Стал полноценным городом</p>
+        </div>
+        <div class="time-point">
+            <div class="dot"></div>
+            <strong>1689</strong>
+            <p>Разрешена прямая торговля с Китаем</p>
+        </div>
+    </div>
+</div>
+
+<!-- Слайд 8: Итог -->
+<div class="slide title-slide">
+    <h1>Вывод</h1>
+    <p>Всего за 40 лет Иркутск превратился из маленького поселения в главный торговый центр всей Восточной Сибири.</p>
+    <p style="margin-top: 30px;"><strong>Спасибо за внимание!</strong></p>
+</div>
+
+</body>
+</html>
